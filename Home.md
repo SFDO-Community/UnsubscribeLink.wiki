@@ -23,9 +23,8 @@ Send an email to anyone from inside Salesforce and include an unsubscribe link r
 <img width=75% style="border: 1px solid black;" alt="Screenshot of Setup --> Settings under Digital Experiences" style="border: 2px solid #000000;" src="https://github.com/user-attachments/assets/ab847efa-3f9d-439e-a3d0-352370cfd017" />
 
 
-**You must have a verified No-Reply Organization-Wide Email Address if you plan to send confirmation email.**
-
-_* Note: this can be completed during setup steps or can be completed prior to installation._
+<br>
+*Note:If you plan to send a confirmation email, an organization wide email address needs to be set up and verified. Detailed instructions [Organization-Wide Email Addresses](https://help.salesforce.com/s/articleView?language=en_US&id=sf.emailadmin_manage_orgwide_email_addresses.htm&type=5)
 
 <img width=75% style="border: 1px solid black;" alt="Setup --> Organization-wide Email and verify that email is verified and there is an email available as No-Reply" src="https://github.com/user-attachments/assets/b7cac7b7-bfd7-4784-a572-35ca79ef7a07" />
 
