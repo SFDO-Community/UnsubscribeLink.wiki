@@ -22,16 +22,15 @@ If you have not already created an Experience Cloud Site you want to host your u
    <img width="800" alt="Exp settings 2" src="https://github.com/SFDO-Community/UnsubscribeLink/blob/main/assets/exp-site2.png">  
    1. If it does not, or if you want to navigate to the right place in the future, go back to Setup \>\> Digital Experiences \>\> All Sites, and click **Builder** next to **Unsubscribe.**  
 7. From the new Experience page from step 6, click **Builder**.  
-8. Dismiss the pop-up welcome window.  
-9. Go to Settings (Gear icon on the left) and check **Guest users can see and interact with the site without logging in.**  
+8. Go to Settings (Gear icon on the left) and check **Guest users can see and interact with the site without logging in.**  
    <img width="800" alt="Exp settings 3" src="https://github.com/SFDO-Community/UnsubscribeLink/blob/main/assets/exp-site3.png">  
-10. You need to configure the Site’s user profile. On Settings, click on **Unsubscribe Profile**.  
+9. You need to configure the Site’s user profile. On Settings, click on **Unsubscribe Profile**.  
     <img width="800" alt="Exp settings 4" src="https://github.com/SFDO-Community/UnsubscribeLink/blob/main/assets/exp-site4.png">  
-11. Go to **Enabled Flow Access** or **Flow Access** section. Click **Edit**.  
+10. Go to **Enabled Flow Access** or **Flow Access** section. Click **Edit**.  
     <img width="800" alt="Exp settings 5" src="https://github.com/SFDO-Community/UnsubscribeLink/blob/main/assets/exp-site5.png">  
-12. Add four flows with the UnsubscribeLink namespace from the left column to the right. Click **Save**.   
+11. Add four flows with the UnsubscribeLink namespace from the left column to the right. Click **Save**.   
     <img width="800" alt="Exp settings 6" src="https://github.com/SFDO-Community/UnsubscribeLink/blob/main/assets/exp-site6.png">  
-13. Go back to the Experience Site Builder (see step 6.a) and create a new Page by clicking the dropdown menu in the "Home" page at the top bar. 
+12. Go back to the Experience Site Builder (see step 6.a) and create a new Page by clicking the dropdown menu in the "Home" page at the top bar. 
 <img width="800" alt="Screenshot 2026-08-12 at 19 09 27" src="https://github.com/user-attachments/assets/2341a8f7-5db6-4160-81b3-0ad6e30de0c4" />
 
 
