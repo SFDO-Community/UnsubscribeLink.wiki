@@ -16,10 +16,10 @@ Send an email to anyone from inside Salesforce and include an unsubscribe link r
 
 **You must enable Digital Experiences in Setup **before** installation.**
 
-* Search for “Experiences” in Setup.
-* Click Settings under Digital Experiences.
-* Enable Experiences. 
-* Save.
+* Search for “Experiences” in Setup.(1)
+* Click Settings under Digital Experiences.(2)
+* Check 'Enable Digital Experiences'.(3)
+* Save.(4)
 <img width=75% style="border: 1px solid black;" alt="Screenshot of Setup --> Settings under Digital Experiences" style="border: 2px solid #000000;" src="https://github.com/user-attachments/assets/ab847efa-3f9d-439e-a3d0-352370cfd017" />
 
 
