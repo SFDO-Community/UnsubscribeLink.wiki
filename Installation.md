@@ -61,10 +61,6 @@ We need to make sure that the users who administer the system or send emails out
 4. Assign the permission set to your system administrators and any other user who will need to include the link in their emails.  
    1. [How to assign a permission set to a user.](https://help.salesforce.com/s/articleView?id=sf.perm_sets_manage_assignments.htm&type=5)
 
-## Create an Organization Wide Email Address, If Applicable
-
-If you plan to send a confirmation email when someone opts out (it will say something like “You successfully unsubscribed.”), then you need an Organization Wide Email Address. [Instructions on how to set that up are here](https://help.salesforce.com/s/articleView?id=sf.emailadmin_manage_orgwide_email_addresses.htm&type=5).
-
 ## Strongly suggested updates: Page Layouts and Fields 
 
 We recommend adding the fields this app uses to your Contact and/or Lead page layouts and lightning page. 
