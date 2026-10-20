@@ -75,10 +75,6 @@ We recommend adding the fields this app uses to your Contact and/or Lead page la
    2. Add the Unsubscribe related list. In the related list editor, add the fields Unsubscribe Email, Created Date, and Status.  
 2. If you don’t know how to update page layouts or your lightning page, then be proud of yourself for getting this far in this complex package installation. [Here are some instructions.](https://www.salesforceben.com/salesforce-page-layouts/)
 
-## Add the email action in order to test
-To be able to compose and send emails from the Activity Component, navigate to the Page Layout > Mobile & Lightning Actions section and drag the Email Action into the "Salesforce Mobile and Lightning Experience Actions"
-<img width="800" alt="Screenshot 2026-08-12 at 19 40 55" src="https://github.com/user-attachments/assets/65b4e6fc-3b18-4cab-998b-5acd2305735d" />
-
 ## Run the Set Up Flow
 
 1. Go to Flows in Setup.  
